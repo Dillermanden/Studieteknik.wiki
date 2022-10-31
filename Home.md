@@ -1,3 +1,6 @@
 # Studieteknik
-### Målpind: [https://github.com/Dillermanden/Studieteknik/wiki/_new](Se målpind)
+### Målpind: [Se målpinde](https://github.com/Dillermanden/Studieteknik/wiki/_new)
+
+
+
 
